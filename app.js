@@ -47,14 +47,37 @@
 
 // --------------- Array method---------------------------------------
 
-const customerList = [];
+// const customerList = [];
 
-customerList.push(1);
-customerList.push(2);
-customerList.push(3);
+// customerList.push(1);
+// customerList.push(2);
+// customerList.push(3);
 
-let revAr = customerList.reverse();
+// let revAr = customerList.reverse();
 
-console.log(revAr);
+// console.log(revAr);
+
+const products = [
+    {name : "bun",inStock : true},
+    {name : "car",inStock : false},
+    {name : "bat",inStock : true},
+    {name : "van",inStock : false},
+];
+
+// let inStockItems = products.filter(product => product.inStock == false)
+// console.log(inStockItems);
+
+let inStockItems = products.filter(
+    function (product) {
+        return productFilter(product)
+    }
+)
+
+function productFilter(product) {
+    return product.inStock == true;
+}
+
+console.log(inStockItems);
+
 
 
