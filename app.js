@@ -81,43 +81,58 @@
 
 //------------------step 01 ------------------------
 
-function getsum(num1,num2){
-    return num1 + num2;
-}
+// function getsum(num1,num2){
+//     return num1 + num2;
+// }
 
-getsum(10,20)
+// getsum(10,20)
 
 //------------------step 02 ------------------------
 
-let getsum = function(num1,num2){
-    return num1 + num2;
-}
+// let getsum = function(num1,num2){
+//     return num1 + num2;
+// }
 
-console.log(getsum(10,20));
+// console.log(getsum(10,20));
 
 //------------------step 03 ------------------------
 
-let getSum = (num1, num2) => {
-    return num1+num2;
-}
+// let getSum = (num1, num2) => {
+//     return num1+num2;
+// }
 
-console.log(getSum(10,20));
+// console.log(getSum(10,20));
 
 //------------------step 04 ------------------------
 
-let getSum = (num1, num2) => num1+num2;
+// let getSum = (num1, num2) => num1+num2;
 
-console.log(getSum(10,20));
+// console.log(getSum(10,20));
 
 //------------------step 05 ------------------------
 
-let sample = txtvalue => {
-    return txtvalue;
-}
+// let sample = txtvalue => {
+//     return txtvalue;
+// }
 
-console.log(sample("Hi saman"))
+// console.log(sample("Hi saman"))
 
 //------------------step 06 ------------------------
 
-let sample = txtvalue => txtvalue;
-console.log(sample("Hi saman"))
+// let sample = txtvalue => txtvalue;
+// console.log(sample("Hi saman"))
+
+//---------------------------------------------------------------
+
+const productsList = [
+    { name: "bun", inStock: true },
+    { name: "car", inStock: false },
+    { name: "bat", inStock: true },
+    { name: "van", inStock: false },
+];
+
+// for(product of productsList){
+//     console.log(product);
+// }
+
+productsList.forEach(product => console.log(product));
