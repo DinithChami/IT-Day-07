@@ -25,23 +25,36 @@
 
 //--------------------------------------------------------------
 
-{
-    var studentName = "saman";
-    let age = 18;
-}
+// {
+//     var studentName = "saman";
+//     let age = 18;
+// }
 
-console.log(studentName);
-console.log(age);
+// console.log(studentName);
+// console.log(age);
 
 // ------------- const ---------------------------------------
 
+// const customerList = [];
+
+// customerList.push("saman");
+
+// console.log(customerList);
+
+// customerList = "saman"
+
+// console.log(typeof customerList);
+
+// --------------- Array method---------------------------------------
+
 const customerList = [];
 
-customerList.push("saman");
+customerList.push(1);
+customerList.push(2);
+customerList.push(3);
 
-console.log(customerList);
+let revAr = customerList.reverse();
 
-customerList = "saman"
+console.log(revAr);
 
-console.log(typeof customerList);
 
