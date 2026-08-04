@@ -57,27 +57,67 @@
 
 // console.log(revAr);
 
-const products = [
-    {name : "bun",inStock : true},
-    {name : "car",inStock : false},
-    {name : "bat",inStock : true},
-    {name : "van",inStock : false},
-];
+// const products = [
+//     {name : "bun",inStock : true},
+//     {name : "car",inStock : false},
+//     {name : "bat",inStock : true},
+//     {name : "van",inStock : false},
+// ];
 
-// let inStockItems = products.filter(product => product.inStock == false)
+// let inStockItems = products.filter(product  => product.inStock == false)
 // console.log(inStockItems);
 
-let inStockItems = products.filter(
-    function (product) {
-        return productFilter(product)
-    }
-)
+// let inStockItems = products.filter(
+//     function (product) {
+//         return productFilter(product)
+//     }
+// )
 
-function productFilter(product) {
-    return product.inStock == true;
+// function productFilter(product) {
+//     return product.inStock == true;
+// }
+
+// console.log(inStockItems);
+
+//------------------step 01 ------------------------
+
+function getsum(num1,num2){
+    return num1 + num2;
 }
 
-console.log(inStockItems);
+getsum(10,20)
 
+//------------------step 02 ------------------------
 
+let getsum = function(num1,num2){
+    return num1 + num2;
+}
 
+console.log(getsum(10,20));
+
+//------------------step 03 ------------------------
+
+let getSum = (num1, num2) => {
+    return num1+num2;
+}
+
+console.log(getSum(10,20));
+
+//------------------step 04 ------------------------
+
+let getSum = (num1, num2) => num1+num2;
+
+console.log(getSum(10,20));
+
+//------------------step 05 ------------------------
+
+let sample = txtvalue => {
+    return txtvalue;
+}
+
+console.log(sample("Hi saman"))
+
+//------------------step 06 ------------------------
+
+let sample = txtvalue => txtvalue;
+console.log(sample("Hi saman"))
